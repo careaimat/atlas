@@ -4542,3 +4542,20 @@ textarea:focus-visible {
     top: 78px;
   }
 }
+
+@media (max-width: 1180px) and (min-width: 761px) {
+  /* These bars still scroll sideways; they just do not show a scrollbar */
+  .atlas-root--panel :is(.atlas-slot--bottom-center, .atlas-slot--bottom-left, .atlas-brush-legend, .atlas-timeline) {
+    scrollbar-width: none;
+  }
+
+  /* Leave room for the play button rather than the totals, which the panel shows anyway */
+  .atlas-root--panel .atlas-timeline__count {
+    display: none;
+  }
+
+  /* The panel already explains how to start */
+  .atlas-root--panel .atlas-empty-cta {
+    display: none;
+  }
+}
